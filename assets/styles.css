@@ -146,6 +146,7 @@ h1 { max-width: 720px; margin-bottom: 24px; font-size: clamp(2.8rem, 7vw, 5.8rem
 .store-link { display: inline-flex; align-items: center; gap: 9px; color: var(--ink-soft); font-size: .9rem; font-weight: 600; text-decoration: none; }
 .store-link:hover { color: var(--ink); }
 .store-link img { width: 22px; height: 22px; object-fit: contain; }
+.store-link .store-icon-apple { transform: translateY(-1px); }
 
 .live-card { position: relative; aspect-ratio: 8 / 7; border-radius: 32px; background-color: #1c1c1c; background-image: url("dayily-search-workout.webp"); background-position: 74% center; background-size: cover; box-shadow: var(--shadow); overflow: hidden; }
 .live-card .phone { display: none; }
