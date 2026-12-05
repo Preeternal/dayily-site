@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Download Dayily</title>
+  <script>
+    const APP_STORE_URL = 'https://apps.apple.com/us/app/dayily/id6821634943';
+    const GOOGLE_PLAY_URL = 'https://play.google.com/store/apps/details?id=com.dayily';
+    const ua = navigator.userAgent;
+
+    if (/iPhone|iPad|iPod/i.test(ua)) {
+      location.replace(APP_STORE_URL);
+    } else if (/Android/i.test(ua)) {
+      location.replace(GOOGLE_PLAY_URL);
+    } else {
+      location.replace('../');
+    }
+  </script>
+</head>
+<body>
+  <a href="../">Visit Dayily website</a>
+</body>
+</html>
